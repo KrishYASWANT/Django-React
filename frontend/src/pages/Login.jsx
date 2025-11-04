@@ -50,7 +50,7 @@ const Login = () => {
 
     try {
       // call your backend login route (custom) - matches earlier examples
-      const res = await api.post("/auth/login/", payload);
+      const res = await api.post("/login/", payload);
 
       // success shape expected: { user, tokens: { access, refresh } }
       if (res.status === 200 && res.data?.tokens) {
